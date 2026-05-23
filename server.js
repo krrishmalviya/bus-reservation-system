@@ -77,7 +77,7 @@ app.get("/", (req, res) => {
 
     <head>
 
-    <title>Bus Reservation System</title>
+    <title>Krishna Journey Lines</title>
 
     <link rel="stylesheet" href="/style.css">
 
@@ -87,7 +87,7 @@ app.get("/", (req, res) => {
 
     <div class="navbar">
 
-    <h1>Bus Reservation System</h1>
+    <h1>Krishna Journey Lines</h1>
 
     </div>
 
