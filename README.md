@@ -42,13 +42,13 @@ Smart Bus Ticket Booking Platform developed using Node.js, Express.js and MongoD
 
 ## Live Seat Layout
 
-![Seat Layout](screenshots/seat-layout.png)
+![Seat Layout](screenshots/seat.png)
 
 ---
 
 ## Booking History
 
-![History](screenshots/history.png)
+![History](screenshots/download.png)
 
 ---
 
