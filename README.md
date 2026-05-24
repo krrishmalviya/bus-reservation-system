@@ -46,7 +46,7 @@ Smart Bus Ticket Booking Platform developed using Node.js, Express.js and MongoD
 
 ---
 
-## Booking History
+## Download Ticket
 
 ![History](screenshots/download.png)
 
